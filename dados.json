@@ -11,23 +11,35 @@
       "score": 75,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 4,206.40",
-        "impressoes": "362,324",
-        "cliques": "8,922",
-        "ctr": "2.46%",
-        "cpm": "R$ 11.61",
-        "cpc": "R$ 0.47",
-        "conversoes": "152",
-        "cpl": "R$ 27.67",
+        "invest": "R$ 2,879.37",
+        "impressoes": "262,254",
+        "cliques": "6,897",
+        "ctr": "2.63%",
+        "cpm": "R$ 10.98",
+        "cpc": "R$ 0.42",
+        "conversoes": "117",
+        "cpl": "R$ 24.61",
         "roas": null,
         "campaigns": [
           {
             "name": "[RJ-ES] …",
-            "spend": "R$ 105.02"
+            "spend": "R$ 91.18"
           }
         ]
       },
-      "meta_mensal": null
+      "meta_mensal": {
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 746.98",
+        "impressoes": "82,213",
+        "cliques": "2,821",
+        "ctr": "3.43%",
+        "cpm": "R$ 9.09",
+        "cpc": "R$ 0.26",
+        "conversoes": "46",
+        "cpl": "R$ 16.24",
+        "roas": null,
+        "campaigns": []
+      }
     },
     {
       "name": "Ventania / Marynga",
@@ -38,27 +50,27 @@
       "score": 90,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 591.26",
-        "impressoes": "82,320",
-        "cliques": "1,518",
+        "invest": "R$ 441.33",
+        "impressoes": "71,646",
+        "cliques": "1,315",
         "ctr": "1.84%",
-        "cpm": "R$ 7.18",
-        "cpc": "R$ 0.39",
+        "cpm": "R$ 6.16",
+        "cpc": "R$ 0.34",
         "conversoes": "1",
-        "cpl": "R$ 591.26",
+        "cpl": "R$ 441.33",
         "roas": null,
         "campaigns": []
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 03/12",
-        "invest": "R$ 138.65",
-        "impressoes": "26,456",
-        "cliques": "503",
-        "ctr": "1.90%",
-        "cpm": "R$ 5.24",
-        "cpc": "R$ 0.28",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 181.01",
+        "impressoes": "35,859",
+        "cliques": "671",
+        "ctr": "1.87%",
+        "cpm": "R$ 5.05",
+        "cpc": "R$ 0.27",
         "conversoes": "1",
-        "cpl": "R$ 138.65",
+        "cpl": "R$ 181.01",
         "roas": null,
         "campaigns": []
       }
@@ -82,12 +94,12 @@
       "score": 70,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 456.42",
-        "impressoes": "36,863",
-        "cliques": "4,465",
-        "ctr": "12.11%",
-        "cpm": "R$ 12.38",
-        "cpc": "R$ 0.10",
+        "invest": "R$ 271.70",
+        "impressoes": "19,926",
+        "cliques": "2,890",
+        "ctr": "14.50%",
+        "cpm": "R$ 13.64",
+        "cpc": "R$ 0.09",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
@@ -114,39 +126,27 @@
       "score": 70,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 2,189.82",
-        "impressoes": "359,565",
-        "cliques": "3,035",
-        "ctr": "0.84%",
-        "cpm": "R$ 6.09",
-        "cpc": "R$ 0.72",
+        "invest": "R$ 3,145.42",
+        "impressoes": "340,053",
+        "cliques": "4,505",
+        "ctr": "1.32%",
+        "cpm": "R$ 9.25",
+        "cpc": "R$ 0.70",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
         "campaigns": [
           {
-            "name": "[ABO] [DIRECT-IG] [DOM] [Início: 30",
-            "spend": "R$ 996.41"
+            "name": "[ABO] [DIRECT-IG] [SÁB] [Início: 08",
+            "spend": "R$ 1,431.62"
           },
           {
-            "name": "[ABO] [DIRECT-IG] [SÁB] [Início: 08",
-            "spend": "R$ 762.21"
+            "name": "[ABO] [DIRECT-IG] [DOM] [Início: 30",
+            "spend": "R$ 1,364.45"
           }
         ]
       },
-      "meta_mensal": {
-        "period": "Novembro/2026 — parcial até 27/11",
-        "invest": "R$ 10,839.38",
-        "impressoes": "2,201,895",
-        "cliques": "16,617",
-        "ctr": "0.75%",
-        "cpm": "R$ 4.92",
-        "cpc": "R$ 0.65",
-        "conversoes": "2",
-        "cpl": "R$ 5,419.69",
-        "roas": null,
-        "campaigns": []
-      }
+      "meta_mensal": null
     },
     {
       "name": "Terra Vitta",
@@ -157,28 +157,28 @@
       "score": 90,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 1,374.17",
-        "impressoes": "66,364",
-        "cliques": "4,627",
-        "ctr": "6.97%",
-        "cpm": "R$ 20.71",
-        "cpc": "R$ 0.30",
-        "conversoes": "16",
+        "invest": "R$ 1,249.30",
+        "impressoes": "64,929",
+        "cliques": "4,547",
+        "ctr": "7.00%",
+        "cpm": "R$ 19.24",
+        "cpc": "R$ 0.27",
+        "conversoes": "18",
         "cpl": null,
-        "roas": "1.40x",
+        "roas": "1.62x",
         "campaigns": []
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 354.94",
-        "impressoes": "24,995",
-        "cliques": "1,764",
-        "ctr": "7.06%",
-        "cpm": "R$ 14.20",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 449.79",
+        "impressoes": "31,111",
+        "cliques": "2,205",
+        "ctr": "7.09%",
+        "cpm": "R$ 14.46",
         "cpc": "R$ 0.20",
-        "conversoes": "7",
+        "conversoes": "10",
         "cpl": null,
-        "roas": "1.67x",
+        "roas": "1.70x",
         "campaigns": []
       }
     },
@@ -201,27 +201,27 @@
       "score": 60,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 565.28",
-        "impressoes": "10,212",
-        "cliques": "351",
-        "ctr": "3.44%",
-        "cpm": "R$ 55.35",
-        "cpc": "R$ 1.61",
+        "invest": "R$ 527.62",
+        "impressoes": "10,153",
+        "cliques": "348",
+        "ctr": "3.43%",
+        "cpm": "R$ 51.97",
+        "cpc": "R$ 1.52",
         "conversoes": "1",
-        "cpl": "R$ 565.28",
+        "cpl": "R$ 527.62",
         "roas": null,
         "campaigns": []
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 263.36",
-        "impressoes": "5,556",
-        "cliques": "184",
-        "ctr": "3.31%",
-        "cpm": "R$ 47.40",
-        "cpc": "R$ 1.43",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 310.07",
+        "impressoes": "6,530",
+        "cliques": "225",
+        "ctr": "3.45%",
+        "cpm": "R$ 47.48",
+        "cpc": "R$ 1.38",
         "conversoes": "1",
-        "cpl": "R$ 263.36",
+        "cpl": "R$ 310.07",
         "roas": null,
         "campaigns": []
       }
@@ -235,36 +235,36 @@
       "score": 90,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 609.18",
-        "impressoes": "20,533",
-        "cliques": "250",
+        "invest": "R$ 590.26",
+        "impressoes": "20,146",
+        "cliques": "246",
         "ctr": "1.22%",
-        "cpm": "R$ 29.67",
-        "cpc": "R$ 2.44",
-        "conversoes": "19",
-        "cpl": "R$ 32.06",
+        "cpm": "R$ 29.30",
+        "cpc": "R$ 2.40",
+        "conversoes": "20",
+        "cpl": "R$ 29.51",
         "roas": null,
         "campaigns": [
           {
-            "name": "[V4]-[FN]-[FIM DA ESCALA 6x1]-[CBO]",
-            "spend": "R$ 255.01"
+            "name": "[V4]-[FN]-[CBO]-[TEST]-[TOP]-[DIA]-",
+            "spend": "R$ 244.96"
           },
           {
-            "name": "[V4]-[FN]-[CBO]-[TEST]-[TOP]-[DIA]-",
-            "spend": "R$ 254.81"
+            "name": "[V4]-[FN]-[FIM DA ESCALA 6x1]-[CBO]",
+            "spend": "R$ 243.30"
           }
         ]
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 253.92",
-        "impressoes": "9,294",
-        "cliques": "112",
-        "ctr": "1.21%",
-        "cpm": "R$ 27.32",
-        "cpc": "R$ 2.27",
-        "conversoes": "11",
-        "cpl": "R$ 23.08",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 308.26",
+        "impressoes": "11,016",
+        "cliques": "129",
+        "ctr": "1.17%",
+        "cpm": "R$ 27.98",
+        "cpc": "R$ 2.39",
+        "conversoes": "12",
+        "cpl": "R$ 25.69",
         "roas": null,
         "campaigns": []
       }
@@ -288,34 +288,34 @@
       "score": 60,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 653.44",
-        "impressoes": "22,331",
-        "cliques": "246",
-        "ctr": "1.10%",
-        "cpm": "R$ 29.26",
-        "cpc": "R$ 2.66",
+        "invest": "R$ 624.54",
+        "impressoes": "21,422",
+        "cliques": "223",
+        "ctr": "1.04%",
+        "cpm": "R$ 29.15",
+        "cpc": "R$ 2.80",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
         "campaigns": [
           {
             "name": "[V4][VENDAS] Mensagens - Interno",
-            "spend": "R$ 223.06"
+            "spend": "R$ 211.88"
           },
           {
             "name": "[V4][VENDAS] Site - Interno — 23-11",
-            "spend": "R$ 206.74"
+            "spend": "R$ 207.50"
           }
         ]
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 256.57",
-        "impressoes": "8,704",
-        "cliques": "86",
-        "ctr": "0.99%",
-        "cpm": "R$ 29.48",
-        "cpc": "R$ 2.98",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 316.54",
+        "impressoes": "10,992",
+        "cliques": "102",
+        "ctr": "0.93%",
+        "cpm": "R$ 28.80",
+        "cpc": "R$ 3.10",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
@@ -371,34 +371,34 @@
       "score": 70,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 561.37",
-        "impressoes": "18,632",
-        "cliques": "569",
-        "ctr": "3.05%",
-        "cpm": "R$ 30.13",
-        "cpc": "R$ 0.99",
+        "invest": "R$ 507.70",
+        "impressoes": "23,857",
+        "cliques": "760",
+        "ctr": "3.19%",
+        "cpm": "R$ 21.28",
+        "cpc": "R$ 0.67",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
         "campaigns": [
           {
-            "name": "[WPP] Campanha Black Friday - Barra",
-            "spend": "R$ 274.99"
+            "name": "[WPP] Campanha Kérastase - Barra Sh",
+            "spend": "R$ 232.04"
           },
           {
-            "name": "[WPP] Campanha Kérastase - Barra Sh",
-            "spend": "R$ 171.02"
+            "name": "[WPP] Campanha Black Friday - Barra",
+            "spend": "R$ 117.70"
           }
         ]
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 03/12",
-        "invest": "R$ 148.97",
-        "impressoes": "8,899",
-        "cliques": "304",
-        "ctr": "3.42%",
-        "cpm": "R$ 16.74",
-        "cpc": "R$ 0.49",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 288.85",
+        "impressoes": "16,783",
+        "cliques": "536",
+        "ctr": "3.19%",
+        "cpm": "R$ 17.21",
+        "cpc": "R$ 0.54",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
@@ -414,36 +414,36 @@
       "score": null,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 645.73",
-        "impressoes": "14,934",
-        "cliques": "310",
-        "ctr": "2.08%",
-        "cpm": "R$ 43.24",
-        "cpc": "R$ 2.08",
-        "conversoes": "4",
-        "cpl": "R$ 161.43",
+        "invest": "R$ 638.15",
+        "impressoes": "14,753",
+        "cliques": "292",
+        "ctr": "1.98%",
+        "cpm": "R$ 43.26",
+        "cpc": "R$ 2.19",
+        "conversoes": "5",
+        "cpl": "R$ 127.63",
         "roas": null,
         "campaigns": [
           {
-            "name": "[V4]-[FESTA DA FIRMA]-[CBO]-[TEST]-",
-            "spend": "R$ 143.24"
+            "name": "[V4]-[FN-][CBO]-[TEST]-[TOP]-[DIA]-",
+            "spend": "R$ 137.09"
           },
           {
-            "name": "[V4]-[FN-][CBO]-[TEST]-[TOP]-[DIA]-",
-            "spend": "R$ 142.47"
+            "name": "[V4]-[FESTA DA FIRMA]-[CBO]-[TEST]-",
+            "spend": "R$ 137.07"
           }
         ]
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 284.83",
-        "impressoes": "7,031",
-        "cliques": "129",
-        "ctr": "1.83%",
-        "cpm": "R$ 40.51",
-        "cpc": "R$ 2.21",
-        "conversoes": "2",
-        "cpl": "R$ 142.41",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 354.43",
+        "impressoes": "8,288",
+        "cliques": "147",
+        "ctr": "1.77%",
+        "cpm": "R$ 42.76",
+        "cpc": "R$ 2.41",
+        "conversoes": "3",
+        "cpl": "R$ 118.14",
         "roas": null,
         "campaigns": []
       }
@@ -457,36 +457,36 @@
       "score": null,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 704.23",
-        "impressoes": "11,891",
-        "cliques": "192",
-        "ctr": "1.61%",
-        "cpm": "R$ 59.22",
-        "cpc": "R$ 3.67",
+        "invest": "R$ 695.00",
+        "impressoes": "12,050",
+        "cliques": "202",
+        "ctr": "1.68%",
+        "cpm": "R$ 57.68",
+        "cpc": "R$ 3.44",
         "conversoes": "11",
-        "cpl": "R$ 64.02",
+        "cpl": "R$ 63.18",
         "roas": null,
         "campaigns": [
           {
             "name": "[V4]-[FN]-[NR-1][CBO]-[TEST]-[TOP]-",
-            "spend": "R$ 350.65"
+            "spend": "R$ 349.11"
           },
           {
             "name": "[V4]-[NR-1]-[CBO]-[TEST]-[TOP]-[DIA",
-            "spend": "R$ 142.94"
+            "spend": "R$ 140.19"
           }
         ]
       },
       "meta_mensal": {
-        "period": "Dezembro/2026 — parcial até 04/12",
-        "invest": "R$ 299.42",
-        "impressoes": "5,307",
-        "cliques": "100",
-        "ctr": "1.88%",
-        "cpm": "R$ 56.42",
-        "cpc": "R$ 2.99",
+        "period": "Dezembro/2026 — parcial até 05/12",
+        "invest": "R$ 354.52",
+        "impressoes": "6,350",
+        "cliques": "124",
+        "ctr": "1.95%",
+        "cpm": "R$ 55.83",
+        "cpc": "R$ 2.86",
         "conversoes": "3",
-        "cpl": "R$ 99.81",
+        "cpl": "R$ 118.17",
         "roas": null,
         "campaigns": []
       }
@@ -500,12 +500,12 @@
       "score": 50,
       "meta_semanal": {
         "period": null,
-        "invest": "R$ 156.65",
-        "impressoes": "7,804",
-        "cliques": "148",
-        "ctr": "1.90%",
-        "cpm": "R$ 20.07",
-        "cpc": "R$ 1.06",
+        "invest": "R$ 104.90",
+        "impressoes": "5,564",
+        "cliques": "115",
+        "ctr": "2.07%",
+        "cpm": "R$ 18.85",
+        "cpc": "R$ 0.91",
         "conversoes": "0",
         "cpl": null,
         "roas": null,
